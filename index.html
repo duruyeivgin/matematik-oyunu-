@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Geometri Kart Oyunu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Üçgende Eşlik ve Benzerlik</h1>
+        <div class="stats">
+            Puan: <span id="score">0</span> | Soru: <span id="q-count">1</span>/10
+        </div>
+
+        <div class="card-area">
+            <div class="card">
+                <h3>1. Üçgen</h3>
+                <p id="t1-text"></p>
+            </div>
+            <div class="card">
+                <h3>2. Üçgen</h3>
+                <p id="t2-text"></p>
+            </div>
+        </div>
+
+        <div class="button-group">
+            <button onclick="check('KKK')">K.K.K (Eşlik)</button>
+            <button onclick="check('KAK')">K.A.K (Eşlik)</button>
+            <button onclick="check('AKA')">A.K.A (Eşlik)</button>
+            <button onclick="check('BENZER')">BENZERLİK (A.A)</button>
+        </div>
+        <p id="feedback"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
